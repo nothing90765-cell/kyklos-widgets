@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  body {
+    margin: 0;
+    padding: 4px;
+    background-color: transparent;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+
+  .hud-container {
+    background-color: #0b0e11;
+    border: 1px solid #232a32;
+    /* Subtle clipped corner look */
+    clip-path: polygon(
+      0 0, 
+      calc(100% - 16px) 0, 
+      100% 16px, 
+      100% 100%, 
+      16px 100%, 
+      0 calc(100% - 16px)
+    );
+    color: #b4bec9;
+    position: relative;
+  }
+
+  /* Top tactical bar */
+  .hud-top {
+    background-color: #11161b;
+    border-bottom: 1px solid #232a32;
+    padding: 12px 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .title-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .accent-block {
+    width: 6px;
+    height: 18px;
+    background-color: #4fd1c5;
+  }
+
+  .hud-title {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: #f0f4f8;
+    text-transform: uppercase;
+  }
+
+  .hud-code {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 11px;
+    color: #4fd1c5;
+    letter-spacing: 1px;
+  }
+
+  /* 2x2 Telemetry Grid */
+  .stat-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    background-color: #1c2229;
+    gap: 1px;
+    border-bottom: 1px solid #232a32;
+  }
+
+  .stat-box {
+    background-color: #0e1216;
+    padding: 10px 16px;
+  }
+
+  .stat-label {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 10.5px;
+    text-transform: uppercase;
+    color: #63707e;
+    letter-spacing: 0.8px;
+    display: block;
+    margin-bottom: 3px;
+  }
+
+  .stat-value {
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #e2e8f0;
+  }
+
+  /* Main Lore Text */
+  .hud-content {
+    padding: 18px;
+    font-size: 14px;
+    line-height: 1.68;
+  }
+
+  .hud-content p {
+    margin: 0 0 14px 0;
+  }
+
+  .hud-content p:last-child {
+    margin-bottom: 0;
+  }
+
+  .key-term {
+    color: #f0f4f8;
+    border-bottom: 1px dotted #4fd1c5;
+  }
+
+  .badge-m {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 12px;
+    color: #0b0e11;
+    background-color: #4fd1c5;
+    font-weight: bold;
+    padding: 0px 5px;
+    border-radius: 2px;
+  }
+
+  /* Minimal bottom status strip */
+  .hud-footer {
+    background-color: #090b0e;
+    border-top: 1px solid #191f26;
+    padding: 6px 18px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 10.5px;
+    color: #4a5562;
+    display: flex;
+    justify-content: space-between;
+  }
+</style>
+</head>
+<body>
+
+<div class="hud-container">
+  <div class="hud-top">
+    <div class="title-group">
+      <div class="accent-block"></div>
+      <h2 class="hud-title">Kyklos Overview</h2>
+    </div>
+    <span class="hud-code">SEC-01 // ASTROMETRY</span>
+  </div>
+
+  <div class="stat-grid">
+    <div class="stat-box">
+      <span class="stat-label">Morphology Class</span>
+      <span class="stat-value">Barred Spiral</span>
+    </div>
+    <div class="stat-box">
+      <span class="stat-label">Galactic Diameter</span>
+      <span class="stat-value">107,400+ LY</span>
+    </div>
+    <div class="stat-box">
+      <span class="stat-label">Disc Thickness (Core / Rim)</span>
+      <span class="stat-value">1,120 LY / 250 LY</span>
+    </div>
+    <div class="stat-box">
+      <span class="stat-label">Galactic Center</span>
+      <span class="stat-value">Sagittarius A*</span>
+    </div>
+  </div>
+
+  <div class="hud-content">
+    <p>
+      The <span class="key-term">Galaxy of Kyklos</span> is a vast galaxy, spanning over <span class="key-term">107,400 LY</span> across in diameter. Its thickness varies from <span class="key-term">1,120 LY</span> at the center, down to just over <span class="key-term">250 LY</span> at the very edges. It houses four major regions, pictured to the left, dividing it into quadrants.
+    </p>
+    <p>
+      Officially, Kyklos is classified as a barred spiral galaxy, with the supermassive black hole <span class="key-term">Sagittarius A*</span> located at the Galactic Center. It also has several named arms, major arms labeled with <span class="badge-m">(M)</span>, and others being smaller, or minor arms.
+    </p>
+  </div>
+
+  <div class="hud-footer">
+    <span>QUADRANT INDEX: 4 REGIONS</span>
+    <span>STATUS: VERIFIED</span>
+  </div>
+</div>
+
+</body>
+</html>
